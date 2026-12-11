@@ -469,6 +469,7 @@ if (formData.id) {
                                     <option value="Efectivo">Efectivo</option>
                                     <option value="Transferencia">Transferencia</option>
                                     <option value="Cheque">Cheque</option>
+                                    <option value="Ajuste">Ajuste</option>
                                 </select>
                             </div>
 
